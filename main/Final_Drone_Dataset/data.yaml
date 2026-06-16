@@ -1,0 +1,7 @@
+path: C:\Users\Acer\Desktop\python\main\Final_Drone_Dataset
+train: images/train
+val: images/val
+
+
+nc: 2
+names: ['outer_marker', 'inner_marker']
